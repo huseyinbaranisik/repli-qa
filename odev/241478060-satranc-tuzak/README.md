@@ -103,8 +103,8 @@ A mock-model run of `eval_diff.mjs` also showed a real weakness of the hybrid mo
 Node.js 18 or newer. No Python needed.
 
 ```bash
-git clone https://github.com/huseyinbaranisik/YZM301_week_5_Satranc_Tuzak.git
-cd YZM301_week_5_Satranc_Tuzak
+git clone -b odev/241478060-satranc-tuzak https://github.com/huseyinbaranisik/repli-qa.git
+cd repli-qa/odev/241478060-satranc-tuzak
 npm install
 ```
 
