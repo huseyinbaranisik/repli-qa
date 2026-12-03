@@ -1,0 +1,333 @@
+{
+  "category_keywords": {
+    "hizli-matlar": ["hizli mat", "en kisa mat", "erken mat", "acemi"],
+    "acik-oyunlar": ["italyan", "italian", "giuoco", "iki at", "two knights", "acik oyun", "e4 e5", "philidor", "petrov", "rus savunmasi"],
+    "vezir-piyonu": ["vezir gambiti", "queens gambit", "vezir piyonu", "d4 d5", "d4 e5", "londra"],
+    "ispanyol": ["ispanyol", "ruy lopez", "lopez", "fb5", "bb5", "berlin"],
+    "yari-acik": ["sicilya", "sicilian", "caro kann", "caro", "kann", "e4 c5", "e4 c6", "yari acik"]
+  },
+  "traps": [
+    {
+      "id": "APTAL_MATI_01",
+      "category": "hizli-matlar",
+      "title": "Aptal Matı (Fool's Mate)",
+      "summary": "Beyaz f ve g piyonlarını açarsa siyah vezir h4'ten 2. hamlede mat eder.",
+      "keywords": ["aptal mati", "aptal", "fools mate", "fool mate", "fool", "en hizli mat", "2 hamlede mat", "iki hamlede mat", "vh4", "qh4", "f3 g4", "g4 vh4"],
+      "moves": ["f3", "e5", "g4", "Qh4#"],
+      "captions": [
+        "Beyaz f3 oynuyor: şahın önündeki çapraz zayıflıyor.",
+        "Siyah merkezi alıyor, vezirin önü açılıyor.",
+        "g4?? İkinci büyük hata, e1-h4 çaprazı tamamen açıldı.",
+        "Vh4#! Satranç tarihinin en kısa matı."
+      ],
+      "lesson": "Açılışta şahın önündeki f ve g piyonlarını boş yere oynama."
+    },
+    {
+      "id": "COBAN_MATI_01",
+      "category": "hizli-matlar",
+      "title": "Çoban Matı (Scholar's Mate)",
+      "summary": "Vezir ve fil f7 karesine birlikte saldırır; savunulmazsa 4 hamlede mat.",
+      "keywords": ["coban mati", "coban", "scholars mate", "scholar", "4 hamlede mat", "dort hamlede mat", "vh5", "qh5", "vxf7", "qxf7", "f7 karesi", "f7 piyon", "f7", "vezir erken", "erken vezir"],
+      "moves": ["e4", "e5", "Bc4", "Nc6", "Qh5", "Nf6", "Qxf7#"],
+      "captions": [
+        "Beyaz merkeze piyon sürüyor.",
+        "Siyah da aynı şekilde karşılık veriyor.",
+        "Fc4: fil, f7'deki zayıf piyona nişan alıyor.",
+        "Siyah doğal bir gelişim hamlesi yapıyor.",
+        "Vh5: vezir de f7'ye saldırıyor. İki taş tek kareye!",
+        "Af6?? Saldırıyı görmedi, vezire saldırmaya çalışıyor.",
+        "Vxf7#! Fil destekli vezir f7'de mat ediyor."
+      ],
+      "lesson": "f7 (beyaz için f2) açılışta sadece şahın koruduğu en zayıf karedir. Vh5 görünce ...g6 ya da ...Ve7 ile savun."
+    },
+    {
+      "id": "FRIED_LIVER_01",
+      "category": "acik-oyunlar",
+      "title": "Kızarmış Ciğer (Fried Liver) Saldırısı",
+      "summary": "İki At Savunmasında ...Axd5?? sonrası beyaz f7'ye at feda ederek şahı merkeze çeker.",
+      "keywords": ["kizarmis ciger", "ciger", "fried liver", "fegatello", "ag5", "ng5", "axf7", "nxf7", "at fedasi", "at feda", "atini feda", "f7 feda", "f7 ye feda", "f7 ye at", "vf3", "qf3", "sah ortada", "sahim ortada"],
+      "moves": ["e4", "e5", "Nf3", "Nc6", "Bc4", "Nf6", "Ng5", "d5", "exd5", "Nxd5", "Nxf7", "Kxf7", "Qf3+", "Ke6", "Nc3"],
+      "captions": [
+        "Açık oyun başlıyor.",
+        "Siyah simetrik cevap veriyor.",
+        "At gelişiyor, e5'e baskı.",
+        "Siyah e5'i koruyor.",
+        "İtalyan: fil f7'ye bakıyor.",
+        "İki At Savunması.",
+        "Ag5! Fil ve at f7'ye birlikte saldırıyor.",
+        "...d5 doğru fikir: çaprazı kapat.",
+        "Beyaz piyonu alıyor.",
+        "...Axd5?? İşte hata! (...Aa5 gerekiyordu.)",
+        "Axf7!! At feda ediliyor, şah ve vezir çatalda.",
+        "Şah atı almak zorunda.",
+        "Vf3+! Şah hem d5'teki atı korumak zorunda hem de açıkta.",
+        "...Şe6: şah tahtanın ortasında kızarıyor.",
+        "Ac3: d5'e bir saldırgan daha. Beyazın saldırısı çok güçlü."
+      ],
+      "lesson": "İki At Savunmasında 4.Ag5 d5 5.exd5 sonrası ...Axd5 yerine ...Aa5 oyna."
+    },
+    {
+      "id": "LEGAL_MATI_01",
+      "category": "acik-oyunlar",
+      "title": "Legal Matı",
+      "summary": "Beyaz vezirini feda eder; siyah veziri alırsa atlar ve fil ile mat gelir.",
+      "keywords": ["legal mati", "legal", "de legal", "kermur", "vezir fedasi", "vezir feda", "fg4", "bg4", "ad5", "nd5", "bxd1", "fxd1", "veziri birakti", "vezir alirsa", "vezir bedava", "vezir verdi", "cividen kurtul", "civi sahte"],
+      "moves": ["e4", "e5", "Nf3", "d6", "Bc4", "Bg4", "Nc3", "g6", "Nxe5", "Bxd1", "Bxf7+", "Ke7", "Nd5#"],
+      "captions": [
+        "Açık oyun.",
+        "Siyah e5'te.",
+        "At e5'e baskı yapıyor.",
+        "Philidor Savunması: ...d6.",
+        "Fil f7'ye bakıyor.",
+        "...Fg4: f3'teki atı vezire çiviliyor (pin).",
+        "Ac3: gelişim.",
+        "...g6? Yavaş bir hamle.",
+        "Axe5!! Çivi sahte: at e5'e atlıyor, vezir feda!",
+        "...Fxd1?? Veziri almak açgözlülük.",
+        "Fxf7+! Şah kaçmak zorunda.",
+        "...Şe7 tek kare.",
+        "Ad5#! Üç küçük taş mat ediyor."
+      ],
+      "lesson": "Bir çivi (pin) her zaman gerçek değildir. Vezir 'bedava' görünüyorsa önce mat tehditlerini kontrol et."
+    },
+    {
+      "id": "BLACKBURNE_SHILLING_01",
+      "category": "acik-oyunlar",
+      "title": "Blackburne–Shilling Tuzağı",
+      "summary": "Siyah 3...Ad4 ile e5'i bırakır; beyaz açgözlüce Axe5 oynarsa siyah vezirle mat eder.",
+      "keywords": ["blackburne", "shilling", "kostic", "ad4", "nd4", "vg5", "qg5", "vxg2", "qxg2", "af3", "nf3 mat", "e5 bedava"],
+      "moves": ["e4", "e5", "Nf3", "Nc6", "Bc4", "Nd4", "Nxe5", "Qg5", "Nxf7", "Qxg2", "Rf1", "Qxe4+", "Be2", "Nf3#"],
+      "captions": [
+        "Açık oyun.",
+        "Siyah simetrik.",
+        "At gelişiyor.",
+        "Siyah e5'i koruyor.",
+        "İtalyan.",
+        "...Ad4!? Kural dışı görünen bir hamle: e5 bedava mı?",
+        "Axe5? Açgözlü! Yem alındı.",
+        "...Vg5! Hem atı hem g2'yi vuruyor.",
+        "Axf7? Beyaz kaleyi kovalıyor.",
+        "...Vxg2: kale tehdidi.",
+        "Kf1 tek savunma.",
+        "...Vxe4+! Şah çeken vezir.",
+        "Fe2 araya giriyor.",
+        "...Af3#! Boğulmuş mata yakın bir bitiş."
+      ],
+      "lesson": "Bedava piyon bazen yemdir. Almadan önce rakibin vezir hamlelerini kontrol et."
+    },
+    {
+      "id": "PETROV_TUZAK_01",
+      "category": "acik-oyunlar",
+      "title": "Petrov (Rus) Savunması Vezir Tuzağı",
+      "summary": "Petrov'da simetriyi bozmadan ...Axe4 oynayan siyah, Ve2 ve açık şahla vezirini kaybeder.",
+      "keywords": ["petrov tuzagi", "rus tuzagi", "russian", "ve2", "qe2", "ac6+", "nc6+", "acik sah", "discovered check", "simetri"],
+      "moves": ["e4", "e5", "Nf3", "Nf6", "Nxe5", "Nxe4", "Qe2", "Nf6", "Nc6+"],
+      "captions": [
+        "Açık oyun.",
+        "Siyah e5'te.",
+        "At e5'e saldırıyor.",
+        "Petrov: siyah karşı saldırı yapıyor.",
+        "Axe5: piyonu aldı.",
+        "...Axe4? Simetriyi korumak tuzaktır (...d6 gerekiyordu).",
+        "Ve2! e-hattında bir şey olacak.",
+        "...Af6?? Veziri görmedi.",
+        "Ac6+!! Açık şah: at hem şaha yol açıyor hem d8'deki veziri vuruyor."
+      ],
+      "lesson": "Petrov'da 3.Axe5 sonrası önce ...d6 ile atı kov, sonra e4'ü al."
+    },
+    {
+      "id": "FIL_TUZAGI_01",
+      "category": "vezir-piyonu",
+      "title": "Fil Tuzağı (Elephant Trap)",
+      "summary": "Vezir Gambiti Reddinde beyaz d5'i alırsa ...Fb4+ ile vezir kaybeder.",
+      "keywords": ["fil tuzagi", "elephant", "elephant trap", "vezir gambiti reddi", "queens gambit declined", "fg5", "bg5", "axd5", "nxd5", "abd7", "nbd7", "fb4+", "bb4+", "cxd5", "civili", "civili at", "d5 civili"],
+      "moves": ["d4", "d5", "c4", "e6", "Nc3", "Nf6", "Bg5", "Nbd7", "cxd5", "exd5", "Nxd5", "Nxd5", "Bxd8", "Bb4+", "Qd2", "Bxd2+", "Kxd2", "Kxd8"],
+      "captions": [
+        "Vezir piyonu açılışı.",
+        "Siyah merkezde.",
+        "Vezir Gambiti!",
+        "...e6: gambiti reddediyor.",
+        "Gelişim.",
+        "Siyah da gelişiyor.",
+        "Fg5: f6'daki atı çiviliyor.",
+        "...Abd7: yem burada kuruluyor.",
+        "Beyaz merkezde değişiyor.",
+        "Siyah geri alıyor.",
+        "Axd5?? Çivili at 'bedava' gibi görünüyor...",
+        "...Axd5! Siyah veziri feda ediyor!",
+        "Fxd8 vezir alındı. Ama...",
+        "...Fb4+! Şah çekip beyaz veziri vuruyor.",
+        "Vd2 tek savunma.",
+        "...Fxd2+ vezir geri.",
+        "Şxd2.",
+        "...Şxd8: siyah bir taş önde."
+      ],
+      "lesson": "Çivili bir atı almadan önce, çivinin bozulmasıyla gelen şahları hesapla."
+    },
+    {
+      "id": "LASKER_TUZAGI_01",
+      "category": "vezir-piyonu",
+      "title": "Lasker Tuzağı (Albin Karşı Gambiti)",
+      "summary": "Siyah piyonu g1'de ATA terfi ettirerek şah çeker ve kazanır. Nadir bir alt terfi!",
+      "keywords": ["lasker", "lasker tuzagi", "albin", "karsi gambit", "counter gambit", "alt terfi", "at terfi", "ata terfi", "underpromotion", "fxg1", "terfi", "son sira", "vezir degil at", "fb4+", "bb4+"],
+      "moves": ["d4", "d5", "c4", "e5", "dxe5", "d4", "e3", "Bb4+", "Bd2", "dxe3", "Bxb4", "exf2+", "Ke2", "fxg1=N+", "Ke1", "Qh4+"],
+      "captions": [
+        "Vezir piyonu.",
+        "Siyah merkezde.",
+        "Vezir Gambiti.",
+        "...e5!? Albin Karşı Gambiti.",
+        "Beyaz piyonu alıyor.",
+        "...d4: piyon beyazın içine giriyor.",
+        "e3? Doğal görünen ama hatalı bir hamle.",
+        "...Fb4+!",
+        "Fd2.",
+        "...dxe3! Siyah fil vermeye hazır.",
+        "Fxb4?? Fil alındı.",
+        "...exf2+ şah çekiyor.",
+        "Şe2.",
+        "...fxg1=A+!! Vezir değil ATA terfi, çünkü şah çekiyor!",
+        "Şe1.",
+        "...Vh4+ ve siyah saldırısı ezici."
+      ],
+      "lesson": "Albin'de 4.e3? yerine 4.Af3 oyna. Terfide her zaman vezir en iyisi değildir!"
+    },
+    {
+      "id": "ENGLUND_TUZAGI_01",
+      "category": "vezir-piyonu",
+      "title": "Englund Gambiti Tuzağı",
+      "summary": "1.d4 e5 sonrası beyaz b2'yi bırakırsa siyah vezir c1'de mat eder.",
+      "keywords": ["englund", "englund gambiti", "ve7", "qe7", "vb4", "qb4", "vxb2", "qxb2", "vc1", "qc1", "b2 piyonu"],
+      "moves": ["d4", "e5", "dxe5", "Nc6", "Nf3", "Qe7", "Bf4", "Qb4+", "Bd2", "Qxb2", "Bc3", "Bb4", "Qd2", "Bxc3", "Qxc3", "Qc1#"],
+      "captions": [
+        "Beyaz d4.",
+        "...e5?! Englund Gambiti: şüpheli ama tuzaklı.",
+        "Beyaz piyonu alıyor.",
+        "...Ac6: e5'e baskı.",
+        "Af3 piyonu koruyor.",
+        "...Ve7: vezir e5'e bakıyor.",
+        "Ff4 de koruyor.",
+        "...Vb4+! Çatal: şah ve b2.",
+        "Fd2.",
+        "...Vxb2: kale tehdidi.",
+        "Fc3? Doğal ama hatalı.",
+        "...Fb4! Çivi.",
+        "Vd2??",
+        "...Fxc3!",
+        "Vxc3.",
+        "...Vc1#! Kale ve şah aynı hatta kaldı."
+      ],
+      "lesson": "Englund'da beyaz için en güvenli yol 5.Vd2 veya 5.Ac3 ile sakin gelişmektir."
+    },
+    {
+      "id": "NUH_GEMISI_01",
+      "category": "ispanyol",
+      "title": "Nuh'un Gemisi Tuzağı (Noah's Ark)",
+      "summary": "İspanyol'da b3'teki beyaz fil ...c5-c4 piyon zinciriyle hapsedilir.",
+      "keywords": ["nuh", "nuhun gemisi", "noah", "noahs ark", "fil hapsi", "fil kapani", "hapsolan fil", "fb3", "bb3", "a6 b5", "c5 c4", "piyon zinciri"],
+      "moves": ["e4", "e5", "Nf3", "Nc6", "Bb5", "a6", "Ba4", "d6", "d4", "b5", "Bb3", "Nxd4", "Nxd4", "exd4", "Qxd4", "c5", "Qd5", "Be6", "Qc6+", "Bd7", "Qd5", "c4"],
+      "captions": [
+        "Açık oyun.", "Siyah e5.", "At gelişiyor.", "Siyah koruyor.",
+        "İspanyol (Ruy Lopez)!", "...a6: fili soruyor.", "Fa4.", "...d6: Steinitz savunması.",
+        "d4: merkezi açıyor.", "...b5: fili kovalamaya devam.", "Fb3.",
+        "...Axd4!", "Axd4.", "...exd4.",
+        "Vxd4?? Piyonu vezirle aldı.", "...c5! Vezir kovalanıyor.",
+        "Vd5.", "...Fe6 tempo kazanıyor.", "Vc6+.", "...Fd7.", "Vd5.",
+        "...c4! Fil a2-b3'te hapsoldu. Nuh'un gemisi kapandı!"
+      ],
+      "lesson": "İspanyol'da filini b3'te bırakırken ...a6-b5-c5-c4 piyon zincirine dikkat et."
+    },
+    {
+      "id": "OLTA_TUZAGI_01",
+      "category": "ispanyol",
+      "title": "Olta Tuzağı (Fishing Pole)",
+      "summary": "Siyah g4'e atını yem olarak koyar; hxg4 alınırsa h-hattı açılır ve mat gelir.",
+      "keywords": ["olta", "olta tuzagi", "fishing pole", "fishing", "ag4", "ng4", "h5", "h hatti", "h sutunu", "h piyonu", "rok h", "hxg4", "at yemi", "vh4 h2"],
+      "moves": ["e4", "e5", "Nf3", "Nc6", "Bb5", "Nf6", "O-O", "Ng4", "h3", "h5", "hxg4", "hxg4", "Ne1", "Qh4", "f3", "g3"],
+      "captions": [
+        "Açık oyun.", "Siyah e5.", "At.", "Siyah at.",
+        "İspanyol.", "...Af6: Berlin.", "Kısa rok.",
+        "...Ag4!? Olta atıldı.", "h3: 'At nereye gidiyor?'",
+        "...h5!! At bırakılıyor!", "hxg4?? Yem yutuldu.",
+        "...hxg4: h-hattı açıldı, kale h8'de bekliyor.",
+        "Ae1: g4 tehdidinden kaçış.", "...Vh4: h2 tehdidi.",
+        "f3: şaha nefes vermek istiyor.", "...g3! Vh2# tehdidi durdurulamıyor."
+      ],
+      "lesson": "Rok yapılmış şahın önünde açılan h-hattı ölümcüldür. Olta atını almak yerine Te1 veya c3 oyna."
+    },
+    {
+      "id": "MORTIMER_TUZAGI_01",
+      "category": "ispanyol",
+      "title": "Mortimer Tuzağı",
+      "summary": "Siyah ...Ae7 ile e5'i bırakır; Axe5? sonrası ...c6 ve ...Va5+ çatalı kazanır.",
+      "keywords": ["mortimer", "mortimer tuzagi", "ae7", "ne7", "va5+", "qa5+", "va5", "qa5", "c6 fil", "berlin d3", "catal"],
+      "moves": ["e4", "e5", "Nf3", "Nc6", "Bb5", "Nf6", "d3", "Ne7", "Nxe5", "c6", "Ba4", "Qa5+", "c3", "Qxe5"],
+      "captions": [
+        "Açık oyun.", "Siyah e5.", "At.", "Siyah at.",
+        "İspanyol.", "...Af6: Berlin.", "d3: sakin.",
+        "...Ae7!? e5 yalnız bırakıldı. Bu bir davet.",
+        "Axe5? Davet kabul edildi.", "...c6! Fil kovalanıyor.",
+        "Fa4.", "...Va5+! Çatal: şah ve e5'teki at.",
+        "c3.", "...Vxe5: siyah bir taş önde."
+      ],
+      "lesson": "Çaprazlarda şah çeken vezir çatallarına dikkat et: a5-e1 çaprazı açıkken atı merkeze atma."
+    },
+    {
+      "id": "SIBIRYA_TUZAGI_01",
+      "category": "yari-acik",
+      "title": "Sibirya Tuzağı (Smith-Morra)",
+      "summary": "Smith-Morra Gambitinde beyaz h3?? oynarsa ...Ad4! ile vezir ya da mat kazanılır.",
+      "keywords": ["sibirya", "siberian", "smith morra", "morra", "morra gambit", "ad4", "nd4", "vh2", "qh2", "h3 hatasi", "vc7", "qc7"],
+      "moves": ["e4", "c5", "d4", "cxd4", "c3", "dxc3", "Nxc3", "Nc6", "Nf3", "e6", "Bc4", "Qc7", "O-O", "Nf6", "Qe2", "Ng4", "h3", "Nd4", "Nxd4", "Qh2#"],
+      "captions": [
+        "Beyaz e4.", "...c5: Sicilya.", "d4.", "...cxd4.",
+        "c3: Smith-Morra Gambiti!", "...dxc3: gambit kabul.", "Axc3: hızlı gelişim.",
+        "...Ac6.", "Af3.", "...e6.", "Fc4.", "...Vc7: vezir h2'ye bakan çaprazda.",
+        "Rok.", "...Af6.", "Ve2.", "...Ag4!? h2'ye ikinci saldırgan.",
+        "h3?? Atı kovalamak istedi...", "...Ad4!! Vezir saldırı altında.",
+        "Axd4??", "...Vh2#! Sibirya soğuğu."
+      ],
+      "lesson": "Rakibin vezir ve atı h2'ye bakıyorsa h3 ile atı kovalamadan önce tüm tehditleri say."
+    },
+    {
+      "id": "MAGNUS_SMITH_01",
+      "category": "yari-acik",
+      "title": "Magnus Smith Tuzağı",
+      "summary": "Sicilya'da beyaz e5 ile merkezi patlatır; ...dxe5?? sonrası Fxf7+ ile siyah vezir düşer.",
+      "keywords": ["magnus smith", "magnus", "sozin", "fc4 g6", "bc4 g6", "dragon fc4", "e5 dxe5", "fxf7+", "bxf7+", "vxd8", "qxd8"],
+      "moves": ["e4", "c5", "Nf3", "d6", "d4", "cxd4", "Nxd4", "Nf6", "Nc3", "Nc6", "Bc4", "g6", "Nxc6", "bxc6", "e5", "dxe5", "Bxf7+", "Kxf7", "Qxd8"],
+      "captions": [
+        "e4.", "...c5: Sicilya.", "Af3.", "...d6.", "d4.", "...cxd4.", "Axd4.",
+        "...Af6.", "Ac3.", "...Ac6.", "Fc4: Sozin tarzı.", "...g6?! Ejder kurulumu, ama burada riskli.",
+        "Axc6.", "...bxc6.", "e5! Merkez patlıyor.",
+        "...dxe5?? d-hattı açıldı.", "Fxf7+! Şah çekiyor.", "...Şxf7.",
+        "Vxd8: vezir düştü."
+      ],
+      "lesson": "Sicilya'da Fc4 varken ...g6 sonrası e5 hamlesine ...dxe5 ile cevap verme."
+    },
+    {
+      "id": "CARO_BOGULMUS_01",
+      "category": "yari-acik",
+      "title": "Caro-Kann Boğulmuş Mat Tuzağı",
+      "summary": "Caro-Kann'da siyah ...Agf6?? oynarsa beyaz at d6'da boğulmuş mat yapar.",
+      "keywords": ["bogulmus mat", "bogulmus", "smothered", "smothered mate", "ad6", "nd6", "ad6#", "nd6#", "agf6", "ngf6", "caro tuzagi"],
+      "moves": ["e4", "c6", "d4", "d5", "Nc3", "dxe4", "Nxe4", "Nd7", "Qe2", "Ngf6", "Nd6#"],
+      "captions": [
+        "e4.", "...c6: Caro-Kann.", "d4.", "...d5.", "Ac3.", "...dxe4.",
+        "Axe4.", "...Ad7.", "Ve2!? Masum görünen, tuzak kuran bir hamle.",
+        "...Agf6?? Doğal gelişim hamlesi...",
+        "Ad6#! e7 piyonu çivili, şah kendi taşlarıyla boğuldu."
+      ],
+      "lesson": "Kendi şahının etrafını taşlarınla kapatma. Ve2 varken e7 piyonu çivilidir."
+    },
+    {
+      "id": "FALLBACK_01",
+      "category": "fallback",
+      "title": "Bu soruyu tanımadım",
+      "summary": "Sorunu katalogdaki bir tuzakla eşleştiremedim. Tuzak adını, açılışı veya hamleleri (ör. 'Vh5 Fc4') yazmayı dene.",
+      "keywords": [],
+      "moves": [],
+      "captions": [],
+      "lesson": "Örnek sorular: 'Çoban matından nasıl korunurum?', 'Kızarmış ciğer nedir?', 'Caro-Kann'da hangi tuzak var?'"
+    }
+  ]
+}
