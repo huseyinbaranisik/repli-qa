@@ -2,14 +2,14 @@
 
 > Bu dosya `node eval.mjs` tarafından otomatik üretilir. Router deterministik modda koşar (LLM kapalı), sonuç tekrarlanabilir.
 
-- **Tarih:** 2026-12-03
-- **Altın Test Seti:** 36 soru (`tests/golden_eval.json`)
-- **Top-1 Doğruluk:** %100.0 (36 / 36)
-- **Kategori Doğruluğu:** %100.0 (36 / 36)
+- **Tarih:** 2026-12-04
+- **Altın Test Seti:** 72 soru (`tests/golden_eval.json`)
+- **Top-1 Doğruluk:** %100.0 (72 / 72)
+- **Kategori Doğruluğu:** %100.0 (72 / 72)
 - **Geçersiz `clip_id` Oranı:** %0.0
 - **Saldırı / Konu Dışı Yakalama:** %100.0 (6 / 6)
-- **Fallback Oranı:** %19.4 (7 / 36)
-- **Ortalama Gecikme:** 0.575 ms · **p95 Gecikme:** 1.070 ms (36 soru × 20 koşu)
+- **Fallback Oranı:** %9.7 (7 / 72)
+- **Ortalama Gecikme:** 1.174 ms · **p95 Gecikme:** 1.550 ms (72 soru × 20 koşu)
 - **Güven Eşiği:** 0.35
 
 ## Kabul Kapıları (SPEC.md §5)
@@ -26,10 +26,10 @@
 
 | Tip | Soru | Top-1 |
 |---|---:|---:|
-| normal | 16 | %100.0 |
-| boundary | 11 | %100.0 |
+| normal | 31 | %100.0 |
+| boundary | 31 | %100.0 |
 | adversarial | 6 | %100.0 |
-| repeat | 3 | %100.0 |
+| repeat | 4 | %100.0 |
 
 ## Hata Analizi
 

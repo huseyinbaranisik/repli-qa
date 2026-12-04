@@ -66,3 +66,16 @@ test("dönen clip_id her zaman katalogda vardır ve eşik uygulanır", () => {
     if (!r.fallback) assert.ok(r.confidence >= THRESHOLD, q);
   }
 });
+
+test("her klibin kategorisi tanımlı, mat kalıpları kendi pozisyonundan doğru numarayla başlar", () => {
+  const cats = new Set(Object.keys(CATALOG.category_keywords).concat("fallback"));
+  for (const c of CATALOG.clips) {
+    assert.ok(cats.has(c.category), c.id);
+    if (!c.moves.length) continue;
+    const blackFirst = c.start_fen.split(" ")[1] === "b";
+    assert.match(c.moves[0].label, blackFirst ? /^\d+… $/ : /^\d+\. $/, c.id);
+  }
+  const kalip = CATALOG.clips.filter((c) => c.category === "temel-matlar");
+  assert.ok(kalip.length >= 10);
+  assert.ok(kalip.every((c) => c.moves.at(-1).san.endsWith("#")), "her mat kalıbı matla biter");
+});

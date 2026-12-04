@@ -14,22 +14,25 @@ const clips = src.traps.map((trap) => {
   if (trap.moves.length !== trap.captions.length) {
     throw new Error(`${trap.id}: ${trap.moves.length} hamle ama ${trap.captions.length} alt yazı var.`);
   }
-  const game = new Chess();
+  // Mat kalıpları kendi pozisyonundan (fen) başlar; diğerleri normal başlangıçtan.
+  const game = new Chess(trap.fen || START_FEN);
   const moves = trap.moves.map((san, i) => {
+    const [, turn, , , , fullmove] = game.fen().split(" ");
+    const label = fullmove + (turn === "w" ? ". " : "… ");
     let mv;
     try {
       mv = game.move(san);
     } catch {
       throw new Error(`${trap.id}: ${i + 1}. yarım hamle '${san}' geçersiz (FEN: ${game.fen()}).`);
     }
-    return { san: mv.san, from: mv.from, to: mv.to, fen: game.fen(), caption: trap.captions[i] };
+    return { san: mv.san, label, from: mv.from, to: mv.to, fen: game.fen(), caption: trap.captions[i] };
   });
   const last = moves.at(-1);
   if (last && last.san.endsWith("#") && !game.isCheckmate()) {
     throw new Error(`${trap.id}: son hamle mat olarak işaretli ama pozisyon mat değil.`);
   }
-  const { captions, ...rest } = trap;
-  return { ...rest, start_fen: START_FEN, moves };
+  const { captions, fen, ...rest } = trap;
+  return { ...rest, start_fen: fen || START_FEN, moves };
 });
 
 const ids = new Set();

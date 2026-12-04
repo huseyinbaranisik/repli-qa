@@ -48,22 +48,25 @@ Anahtar yoksa sistem tamamen deterministik çalışır. Eval de varsayılan olar
 ```
 
 - `clip_id`: **her zaman** katalogda bulunan bir ID'dir. Katalogda olmayan bir ID gelirse (LLM'den bile) zorla `FALLBACK_01` döner.
-- `category`: `hizli-matlar`, `acik-oyunlar`, `vezir-piyonu`, `ispanyol`, `yari-acik` (Sicilya & Caro-Kann) veya `fallback`.
+- `category`: `hizli-matlar`, `acik-oyunlar`, `vezir-piyonu`, `ispanyol`, `yari-acik` (Sicilya, Caro-Kann, Fransız, İskandinav, Pirc, Alekhine), `hint-kanat` (Hint savunmaları ve kanat açılışları), `gambitler`, `temel-matlar` veya `fallback`.
 - `confidence`: 0–1 arası bir değer. Eşik **0.35**, bunun altındaki skorlar fallback'e düşer.
 - `fallback`: `true` ise "Bunu bilmiyorum, ama şu tuzağa bakmak ister misin?" klibi oynar.
 
-## 4. Klip Kataloğu (ilk sürüm, 15 tuzak + fallback)
+## 4. Klip Kataloğu (ilk sürüm 15 tuzak; 4 Aralık genişletmesiyle 65 klip + fallback)
 
 | Kategori | Klipler |
 |---|---|
-| `hizli-matlar` | Aptal matı, Çoban matı |
-| `acik-oyunlar` | Kızarmış Ciğer, Legal matı, Blackburne–Shilling tuzağı, Rus (Petrov) tuzağı |
-| `vezir-piyonu` | Fil tuzağı (Elephant), Lasker tuzağı (Albin), Englund gambiti tuzağı |
-| `ispanyol` | Nuh'un Gemisi tuzağı, Olta (Fishing Pole) tuzağı, Mortimer tuzağı |
-| `yari-acik` | Sibirya tuzağı (Smith-Morra), Magnus Smith tuzağı, Caro-Kann boğulmuş mat tuzağı |
+| `hizli-matlar` | Aptal Matı, Çoban Matı |
+| `acik-oyunlar` | Kızarmış Ciğer Saldırısı, Legal Matı, Blackburne–Shilling Tuzağı, Petrov Savunması Vezir Tuzağı, İtalyan Açılışı, İskoç Açılışı, Philidor Savunması, Damiano Savunması Tuzağı |
+| `vezir-piyonu` | Fil Tuzağı, Lasker Tuzağı, Englund Gambiti Tuzağı, Vezir Gambiti Reddi, Vezir Gambiti Kabulü, Vezir Gambiti Kabulü Tuzağı, Slav Savunması, Londra Sistemi |
+| `ispanyol` | Nuh'un Gemisi Tuzağı, Olta Tuzağı, Mortimer Tuzağı, İspanyol Açılışı Ana Hattı, Berlin Savunması, Tarrasch Tuzağı, Marshall Saldırısı |
+| `yari-acik` | Sibirya Tuzağı, Magnus Smith Tuzağı, Caro-Kann Boğulmuş Mat Tuzağı, Sicilya Najdorf Varyantı, Sicilya Ejder Varyantı, Fransız Savunması, Caro-Kann Klasik Varyant, İskandinav Savunması, Pirc Savunması, Alekhine Savunması |
+| `hint-kanat` | Şah Hint Savunması, Nimzo-Hint Savunması, Katalan Açılışı, Hollanda Savunması, İngiliz Açılışı |
+| `gambitler` | Uzaylı Gambiti, Şah Gambiti, Evans Gambiti, Danimarka Gambiti, İskoç Gambiti, Viyana Gambiti, Cadılar Bayramı Gambiti, Letonya Gambiti, Benko Gambiti, Budapeşte Gambiti: Kieninger Tuzağı, Stafford Gambiti, Blackmar-Diemer Gambiti: Halosar Tuzağı, From Gambiti Tuzağı |
+| `temel-matlar` | Koridor Matı, Boğmaca Matı, Anastasia Matı, Arap Matı, Boden Matı, Damiano Matı, Epolet Matı, Opera Matı, Greco Matı, Merdiven Matı, Vezir ve Şah ile Mat, Kale ve Şah ile Mat |
 | `fallback` | `FALLBACK_01` — "Bu soruyu tanımadım" klibi ve önerilen tuzaklar |
 
-Her tuzağın hamleleri build sırasında chess.js ile doğrulanır. Doğrulanamayan bir tuzak katalogdan çıkarılır.
+Her tuzağın hamleleri build sırasında chess.js ile doğrulanır. Doğrulanamayan bir tuzak katalogdan çıkarılır. Mat kalıpları (`temel-matlar`) başlangıç dizilişi yerine kendi FEN pozisyonundan başlar; FEN de chess.js ile doğrulanır ve kalıbın son hamlesi gerçekten mat olmalıdır.
 
 ## 5. Geliştirme Öncesi Kabul Eşiği
 
