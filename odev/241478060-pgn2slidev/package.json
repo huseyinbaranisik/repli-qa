@@ -1,0 +1,29 @@
+{
+  "name": "pgn2slidev",
+  "version": "1.0.0",
+  "description": "Chess position in, next moves out: an opening index counted from chess.com games, plus PGN to Slidev trap decks. No LLM.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "pgn2slidev": "src/cli.js"
+  },
+  "scripts": {
+    "test": "node --test test/",
+    "slides": "node src/cli.js",
+    "build": "node scripts/build.js",
+    "dev": "slidev decks/legal.md",
+    "site": "node scripts/build.js --site",
+    "data": "node tools/veritabani.mjs",
+    "serve": "node tools/sunucu.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "chess.js": "1.4.0"
+  },
+  "devDependencies": {
+    "@slidev/cli": "^53.2.1",
+    "@slidev/theme-default": "^0.25.0"
+  }
+}

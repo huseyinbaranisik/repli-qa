@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>♞ Satranç Hamle Acil Servisi</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><text y='27' font-size='28' fill='%23e0a24a'>♞</text></svg>">
+<link rel="stylesheet" href="stil.css">
+</head>
+<body>
+<header>
+  <h1>♞ Satranç <span>Hamle</span> Acil Servisi</h1>
+  <p class="sub">Konumunu ver, oynayabileceğin hamleleri gör. Cevap üretmiyoruz: <b id="metaGames">binlerce</b> gerçek chess.com oyununu sayıyoruz.</p>
+</header>
+
+<main>
+  <form id="ask">
+    <textarea id="q" rows="1" autocomplete="off" spellcheck="false" placeholder="Konumu yapıştır: FEN, PGN ya da hamleler (e4 e5 Af3 Ac6)" aria-label="Konum: FEN, PGN ya da hamle listesi"></textarea>
+    <button class="primary" type="submit">Göster</button>
+  </form>
+  <p class="error" id="error" role="alert" hidden></p>
+  <div class="chips" id="chips"></div>
+
+  <section>
+    <div class="board" id="board" aria-label="Satranç tahtası"></div>
+    <div class="caption" id="caption" aria-live="polite"></div>
+    <div class="controls">
+      <button id="first" aria-label="Başa dön" title="Başa dön">⏮</button>
+      <button id="prev" aria-label="Önceki hamle" title="Önceki hamle (←)">◀</button>
+      <button id="next" aria-label="Sonraki hamle" title="Sonraki hamle (→)">▶</button>
+      <button id="last" aria-label="Sona git" title="Sona git">⏭</button>
+      <button id="flip">Tahtayı çevir</button>
+      <button id="reset">Baştan</button>
+    </div>
+    <div class="line" id="line"></div>
+  </section>
+
+  <aside>
+    <div class="card first">
+      <div class="head"><h3>Sonraki hamleler</h3><div class="toggle" id="toggle" hidden></div></div>
+      <h2 id="opening"></h2>
+      <p class="muted" id="status"></p>
+      <div id="moves"></div>
+      <div id="others"></div>
+    </div>
+    <div class="card trap" id="trapCard" hidden></div>
+    <div class="card">
+      <h3>chess.com oyunlarım</h3>
+      <form class="user" id="userForm">
+        <input id="user" type="text" maxlength="30" autocomplete="off" spellcheck="false" placeholder="chess.com kullanıcı adı" aria-label="chess.com kullanıcı adı">
+        <button type="submit">Getir</button>
+      </form>
+      <p class="muted" id="userInfo">Son oyunların gelir. Birini açıp her konumda başka ne oynayabileceğini görürsün.</p>
+      <div id="games"></div>
+    </div>
+    <div class="card">
+      <h3>Tuzaklar</h3>
+      <div id="traps"></div>
+    </div>
+  </aside>
+</main>
+<footer id="footer"></footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<!-- README figürleri. Çizim: node tools/figurler.mjs  (önce node tools/ekran.mjs ile docs/kaynak/*.png) -->
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<style>
+  :root {
+    --zemin: #f7f1e6; --yazi: #3b2f26; --soluk: #6f6254;
+    --vurgu: #b58863; --vurgu-2: #f0d9b5; --vurgu-3: #15781b;
+    --kart: #fffdf8; --koyu-zemin: #1c1713;
+    --baslik-font: Georgia, serif;
+    --govde-font: "Segoe UI", system-ui, sans-serif;
+  }
+  * { box-sizing: border-box; margin: 0; }
+  body { background: var(--zemin); color: var(--yazi); font-family: var(--govde-font); }
+  .figur { display: none !important; position: relative; overflow: hidden; }
+  .figur.goster { display: block !important; }
+  .ikili.goster { display: flex !important; }
+
+  .pencere { background: var(--kart); border-radius: 16px; overflow: hidden; box-shadow: 0 30px 60px rgba(0,0,0,.18), 0 4px 12px rgba(0,0,0,.06); }
+  .pencere .cubuk { height: 40px; background: var(--yazi); display: flex; align-items: center; gap: 8px; padding: 0 18px; }
+  .pencere .cubuk i { width: 12px; height: 12px; border-radius: 50%; background: var(--vurgu); }
+  .pencere .cubuk i:nth-child(2) { background: var(--vurgu-2); }
+  .pencere .cubuk i:nth-child(3) { background: var(--vurgu-3); }
+  .kirp { overflow: hidden; }
+  .kirp img { display: block; object-fit: cover; object-position: top left; width: 100%; height: 100%; }
+
+  #hero { width: 1800px; height: 900px; }
+  #hero .sol { position: absolute; left: 96px; top: 120px; width: 700px; }
+  #hero .ust { color: var(--vurgu); font-weight: 700; letter-spacing: .14em; font-size: 24px; }
+  #hero h1 { font-family: var(--baslik-font); font-size: 110px; line-height: 1.05; margin: 26px 0 24px; font-weight: 700; }
+  #hero .alt { font-size: 34px; line-height: 1.3; font-weight: 500; }
+  #hero .aciklama { font-size: 24px; line-height: 1.55; color: var(--soluk); margin-top: 26px; }
+  #hero code { font: 600 22px Consolas, monospace; background: #efe5d3; padding: 2px 8px; border-radius: 6px; }
+  #hero .hap { display: flex; gap: 14px; margin-top: 34px; flex-wrap: wrap; }
+  #hero .hap span { border: 2px solid var(--yazi); border-radius: 999px; padding: 10px 22px; font-size: 22px; font-weight: 500; }
+  #hero .pencere { position: absolute; left: 850px; top: 130px; width: 880px; }
+  #hero .pencere .kirp { height: 587px; }
+
+  .ikili { width: 1600px; height: 620px; gap: 28px; padding: 32px; }
+  .ikili .pencere { flex: 1; }
+  .ikili .kirp { height: 516px; }
+
+  #test { width: 1600px; height: 560px; padding: 32px; }
+  #test .pencere { background: var(--koyu-zemin); height: 100%; }
+  #test .cubuk { background: #111; color: #a8998a; font: 14px var(--govde-font); }
+  #test .cubuk span { margin-left: 12px; }
+  #test pre { margin: 0; padding: 22px 28px; color: #ede3d3; font: 17px/1.55 Consolas, "Cascadia Mono", monospace; white-space: pre-wrap; }
+  #test pre b { color: #9fbf6a; font-weight: 600; }
+  #test pre em { color: #e0b25a; font-style: normal; }
+</style>
+<script src="../docs/kaynak/test.js"></script>
+</head>
+<body>
+
+<section class="figur" id="hero">
+  <div class="sol">
+    <div class="ust">CHESS.COM DATA · NO LLM</div>
+    <h1>pgn2slidev</h1>
+    <div class="alt">Give it a chess position, see every next move.</div>
+    <div class="aciklama">Moves are ranked by how often strong chess.com players chose them and how those games ended. Known traps get a warning and a slide deck compiled from PGN.</div>
+    <div class="hap"><span>16,008 games</span><span>35 tests</span><span>0 LLM calls</span></div>
+  </div>
+  <div class="pencere"><div class="cubuk"><i></i><i></i><i></i></div><div class="kirp"><img src="../docs/kaynak/site-acilis.png" alt=""></div></div>
+</section>
+
+<section class="figur ikili" id="ekranlar">
+  <div class="pencere"><div class="cubuk"><i></i><i></i><i></i></div><div class="kirp"><img src="../docs/kaynak/site-tuzak.png" alt=""></div></div>
+  <div class="pencere"><div class="cubuk"><i></i><i></i><i></i></div><div class="kirp"><img src="../docs/kaynak/site-mat.png" alt=""></div></div>
+</section>
+
+<section class="figur ikili" id="slaytlar">
+  <div class="pencere"><div class="cubuk"><i></i><i></i><i></i></div><div class="kirp"><img src="../docs/kaynak/legal-10.png" alt=""></div></div>
+  <div class="pencere"><div class="cubuk"><i></i><i></i><i></i></div><div class="kirp"><img src="../docs/kaynak/legal-ozet.png" alt=""></div></div>
+</section>
+
+<section class="figur" id="test">
+  <div class="pencere"><div class="cubuk"><i></i><i></i><i></i><span>npm test</span></div><pre id="cikti"></pre></div>
+</section>
+
+<script>
+  const GECTI = /^(✔)/;
+  const OZET = /^ℹ (tests|pass|fail)/;
+  if (window.TEST_CIKTISI) {
+    const satirlar = window.TEST_CIKTISI.trim().split(/\r?\n/);
+    const toplam = satirlar.filter(s => GECTI.test(s.trim())).length;
+    const son = satirlar.slice(-12);
+    const gizli = toplam - son.filter(s => GECTI.test(s.trim())).length;
+    const goster = [satirlar[0], ''].concat(gizli > 0 ? ['   ... ' + gizli + ' more checks ...'] : [], son);
+    document.getElementById('cikti').innerHTML = goster.map(s => {
+      let h = s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+      if (GECTI.test(s.trim())) h = h.replace(GECTI, '<b>$1</b>');
+      else if (OZET.test(s)) h = '<em>' + h + '</em>';
+      return h;
+    }).join('\n');
+  }
+  const hedef = document.getElementById(location.hash.slice(1));
+  if (hedef) hedef.classList.add('goster');
+</script>
+</body>
+</html>

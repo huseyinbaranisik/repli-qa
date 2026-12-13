@@ -1,0 +1,10 @@
+[Event "Çoban Matı"]
+[Opening "Şah Piyonu Açılışı"]
+[ECO "C20"]
+[Summary "Vezir ve fil birlikte f7'ye saldırır; f7'yi yalnızca şah koruduğu için erken vezir hücumu mat eder."]
+[Avoid "3...Nf6?? yerine 3...g6 veya 3...Qe7 oynanmalı; f7 korunur, vezir sonra kovalanır."]
+[Result "1-0"]
+
+{Yeni başlayanların en sık düştüğü 4 hamlelik mat.}
+1. e4 e5 2. Bc4 {[%cal Gc4f7] Fil f7'yi hedefliyor.} Nc6 3. Qh5 {[%cal Gh5f7,Gc4f7] [%csl Rf7] İki taş aynı kareye: f7.}
+Nf6?? {[%cal Rf6h5] Vezire saldırıyor ama f7'yi korumuyor.} 4. Qxf7# {[%csl Re8] Fil vezirini koruyor, şah alamaz: mat.} 1-0

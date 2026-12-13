@@ -1,0 +1,14 @@
+[Event "Legal Tuzağı"]
+[Opening "Philidor Savunması"]
+[ECO "C41"]
+[Summary "Beyaz, f3 atını açmaz gibi görünen vezir fedasıyla kurtarır: Siyah veziri alırsa küçük taşlarla mat olur."]
+[Avoid "Siyah 5...Fxd1 yerine 5...dxe5 oynamalı; beyaz bir piyon kazanır ama mat yok."]
+[Result "1-0"]
+
+{Kayıt: Legal de Kermeur'a atfedilen klasik tuzak (1750).}
+1. e4 e5 2. Nf3 d6 3. Bc4 {[%cal Gc4f7] Fil f7 zayıf karesine bakıyor.} Bg4
+{[%csl Rf3] Siyah, f3 atını vezire karşı açmaz (pin) yapıyor.}
+4. Nc3 g6? {Gelişimi geciktiren yavaş bir hamle.} 5. Nxe5!! {[%cal Rg4d1,Gc4f7,Ge5f7]
+Vezir feda! At "açmaz"dan çıkıyor çünkü vezir kaybı mat ile karşılanıyor.}
+Bxd1?? {[%csl Rd1] Siyah yemi yutuyor.} 6. Bxf7+ {[%cal Gf7e8] Şah çekiyor; şah tek kareye kaçar.}
+Ke7 7. Nd5# {[%csl Re7] [%cal Gd5e7,Ge5f7] Üç küçük taşla mat.} 1-0

@@ -1,0 +1,7 @@
+node_modules/
+dist/
+decks/
+.env
+.env.*
+.cache/
+docs/kaynak/test.js

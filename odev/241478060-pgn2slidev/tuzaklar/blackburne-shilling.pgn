@@ -1,0 +1,12 @@
+[Event "Blackburne–Shilling Tuzağı"]
+[Opening "İtalyan Oyunu: Blackburne–Shilling Gambiti"]
+[ECO "C50"]
+[Summary "Siyah e5 piyonunu bilerek bırakır; açgözlü Nxe5 ve Nxf7 hamleleri g2 ve e4'ü savunmasız bırakır, at f3'te mat eder."]
+[Avoid "4.Nxe5? yerine 4.Nxd4 exd4 5.c3 veya 4.O-O ile sakin gelişim: beyaz rahat üstün."]
+[Result "0-1"]
+
+{Siyahın kurduğu bir tuzak: kötü görünen 3...Nd4 bir yem.}
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Nd4?! {[%csl Ye5] e5 piyonu artık korumasız görünüyor.}
+4. Nxe5? {Yemi yutuyor.} Qg5! {[%cal Gg5g2,Gg5e5] Vezir hem atı hem g2'yi tehdit ediyor.}
+5. Nxf7?? {[%cal Rf7h8,Rf7d8] Kale ve vezir çatalı, ama çok geç.} Qxg2 6. Rf1 Qxe4+ {[%cal Ge4e2] Şah çekerken e-hattını açıyor.}
+7. Be2 Nf3# {[%csl Re1] [%cal Gf3e1] Kendi taşlarıyla çevrili şaha at matı (boğmaca mat).} 0-1
